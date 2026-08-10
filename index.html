@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Something For You 💗</title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         FIRST PAGE
+    ================================== -->
+
+    <div class="page">
+
+
+        <!-- Floating decorations -->
+
+        <div class="heart heart1">♡</div>
+
+        <div class="heart heart2">♡</div>
+
+        <div class="heart heart3">♡</div>
+
+
+        <div class="sparkle sparkle1">✦</div>
+
+        <div class="sparkle sparkle2">✧</div>
+
+
+
+        <!-- Main paper -->
+
+        <div class="paper">
+
+
+            <!-- Dotted border -->
+
+            <div class="paper-border"></div>
+
+
+
+            <!-- =================================
+                 CAT POLAROID
+            ================================== -->
+
+            <div class="polaroid">
+
+                <div class="tape"></div>
+
+                <img src="images/cat.png"
+                     alt="Cute Cat">
+
+            </div>
+
+
+
+            <!-- Decorative doodles -->
+
+            <div class="doodle doodle1">
+                ♡
+            </div>
+
+            <div class="doodle doodle2">
+                ✧
+            </div>
+
+            <div class="doodle doodle3">
+                ♡
+            </div>
+
+
+
+            <!-- =================================
+                 MAIN CONTENT
+            ================================== -->
+
+            <div class="content">
+
+
+                <h1>
+                    OYEE
+                </h1>
+
+
+                <p class="message">
+                    I made something for you
+                </p>
+
+
+                <div class="underline">
+                    ♡
+                </div>
+
+
+                <p class="question">
+                    Do you want to see?
+                </p>
+
+
+
+                <!-- Buttons -->
+
+                <div class="buttons">
+
+
+                    <!-- YES -->
+
+                    <button onclick="yesClicked()">
+
+                        <span>♡</span>
+
+                        Yes
+
+                        <span>♡</span>
+
+                    </button>
+
+
+
+                    <!-- NO -->
+
+                    <button onclick="noClicked()">
+
+                        <span>♡</span>
+
+                        No
+
+                        <span>♡</span>
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================
+         NO PAGE
+    ================================== -->
+
+    <div class="no-page"
+         id="noPage">
+
+
+        <div class="no-paper">
+
+
+            <!-- Dotted border -->
+
+            <div class="no-paper-border"></div>
+
+
+
+            <!-- Angry Cat -->
+
+            <img src="images/angry-cat.png"
+                 alt="Angry Cat"
+                 class="angry-cat">
+
+
+
+            <!-- Message -->
+
+            <h2>
+                HOW DARE YOU?
+            </h2>
+
+
+
+            <!-- Go Back -->
+
+            <button class="back-button"
+                    onclick="goBack()">
+
+                Go back
+
+            </button>
+
+
+        </div>
+
+    </div>
+<!-- =================================
+     YES PAGE
+================================= -->
+
+<div class="yes-page" id="yesPage">
+
+    <div class="yes-paper">
+
+        <div class="yes-paper-border"></div>
+
+        <!-- Cute Cat -->
+        <img src="images/good-cat.png"
+             alt="Good Girl Cat"
+             class="good-cat">
+
+        <!-- Message -->
+        <h2>
+            Good girl
+            <span>🌻</span>
+        </h2>
+
+        <!-- Click Button -->
+        <button class="click-button"
+                onclick="clickNext()">
+            Click
+        </button>
+
+    </div>
+
+</div> 
+<!-- =================================
+     BIRTHDAY PAGE
+================================= -->
+
+<div class="birthday-page" id="birthdayPage">
+
+    <div class="birthday-paper">
+
+        <div class="birthday-paper-border"></div>
+
+
+        <!-- Cat -->
+        <img src="images/birthday-cat.png"
+             alt="Birthday Cat"
+             class="birthday-cat">
+
+
+        <!-- Birthday Heading -->
+        <h2>
+            HAPPY BIRTHDAY TAMANNA
+            <span>❤️</span>
+        </h2>
+
+
+        <!-- Funny Wish -->
+        <p class="birthday-wish">
+
+            You are my favorite notification 😂❤️
+
+            <br>
+
+            May your life be full of happiness,
+            cake and zero unnecessary drama! 🎂
+
+            <br>
+
+            Stay cute, stay crazy,
+            and please don't get older than me! 😭😂
+
+        </p>
+
+
+        <!-- Next Button -->
+        <button class="next-button"
+                onclick="nextPage()">
+
+            Next →
+
+        </button>
+
+    </div>
+
+</div>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

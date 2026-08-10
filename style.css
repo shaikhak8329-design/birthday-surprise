@@ -1,0 +1,1820 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #2a101b;
+}
+
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.page {
+
+    width: 100%;
+
+    height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #e887a1 0%,
+            #e887a1 38%,
+            #2a101b 38%,
+            #2a101b 100%
+        );
+
+}
+
+
+/* =========================
+   PINK STRIPES
+========================= */
+
+.page::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 38%;
+
+    height: 100%;
+
+    background-image:
+
+        repeating-linear-gradient(
+            90deg,
+            rgba(255,255,255,0.28) 0px,
+            rgba(255,255,255,0.28) 2px,
+            transparent 2px,
+            transparent 13px
+        );
+
+    pointer-events: none;
+
+}
+
+
+/* =========================
+   PAPER
+========================= */
+
+.paper {
+
+    position: relative;
+
+    width: 1100px;
+
+    height: 680px;
+
+    max-width: 90vw;
+
+    max-height: 85vh;
+
+    background: #fffdf5;
+
+    overflow: hidden;
+
+    /*
+       Wavy scrapbook shape
+    */
+
+    border-radius:
+        120px
+        180px
+        100px
+        170px;
+
+    box-shadow:
+
+        0 25px 50px
+        rgba(0,0,0,0.35),
+
+        0 8px 0
+        rgba(214,89,120,0.6);
+
+    /*
+       Grid paper
+    */
+
+    background-image:
+
+        linear-gradient(
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        );
+
+    background-size: 30px 30px;
+
+    z-index: 2;
+
+}
+
+
+/* =========================
+   DOTTED BORDER
+========================= */
+
+.paper-border {
+
+    position: absolute;
+
+    inset: 20px;
+
+    border:
+
+        3px dashed
+        #f2a4b9;
+
+    border-radius:
+        100px
+        160px
+        90px
+        150px;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+}
+
+
+/* =========================
+   CONTENT
+========================= */
+
+.content {
+
+    position: absolute;
+
+    z-index: 5;
+
+    width: 65%;
+
+    left: 4%;
+
+    top: 48%;
+
+    transform: translateY(-50%);
+
+    text-align: center;
+
+}
+
+
+/* =========================
+   OYEE
+========================= */
+
+h1 {
+
+    font-family:
+        'Bebas Neue',
+        sans-serif;
+
+    font-size: 120px;
+
+    line-height: 1;
+
+    letter-spacing: 5px;
+
+    color: #ae3153;
+
+    text-shadow:
+
+        2px 3px 0
+        rgba(120,30,55,0.12);
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================
+   MAIN MESSAGE
+========================= */
+
+.message {
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 48px;
+
+    font-weight: 700;
+
+    color: #24171c;
+
+    line-height: 1;
+
+}
+
+
+/* =========================
+   UNDERLINE
+========================= */
+
+.underline {
+
+    width: 470px;
+
+    max-width: 90%;
+
+    margin: 5px auto;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 25px;
+
+    color: #d25d7c;
+
+    position: relative;
+
+}
+
+
+/* horizontal line */
+
+.underline::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    top: 50%;
+
+    height: 2px;
+
+    background: #d25d7c;
+
+    z-index: -1;
+
+}
+
+
+/* =========================
+   QUESTION
+========================= */
+
+.question {
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 55px;
+
+    color: #b34868;
+
+    font-weight: 600;
+
+    transform: rotate(-2deg);
+
+    margin-top: 8px;
+
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 35px;
+
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+
+    min-width: 160px;
+
+    height: 70px;
+
+    padding: 10px 25px;
+
+    border-radius: 40px;
+
+    border: 3px solid #b44767;
+
+    background: #ce5b7b;
+
+    color: white;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+
+        0 8px 0
+        #a84261,
+
+        0 12px 20px
+        rgba(90,20,40,0.2);
+
+    transition: 0.25s ease;
+
+}
+
+
+/* Button hearts */
+
+button span {
+
+    font-size: 20px;
+
+    margin: 0 5px;
+
+}
+
+
+/* hover */
+
+button:hover {
+
+    transform:
+        translateY(-5px)
+        rotate(-2deg);
+
+    background: #bd4e70;
+
+}
+
+
+/* click */
+
+button:active {
+
+    transform:
+        translateY(3px);
+
+    box-shadow:
+
+        0 3px 0
+        #a84261;
+
+}
+
+
+/* =========================
+   CAT POLAROID
+========================= */
+
+.polaroid {
+
+    position: absolute;
+
+    width: 280px;
+
+    height: 320px;
+
+    right: 45px;
+
+    top: 35px;
+
+    padding: 12px 12px 35px;
+
+    background: white;
+
+    box-shadow:
+
+        0 10px 25px
+        rgba(0,0,0,0.25);
+
+    transform: rotate(5deg);
+
+    z-index: 8;
+
+}
+
+
+/* Cat */
+
+.polaroid img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* =========================
+   TAPE
+========================= */
+
+.tape {
+
+    position: absolute;
+
+    width: 150px;
+
+    height: 45px;
+
+    top: -20px;
+
+    left: 65px;
+
+    background:
+
+        repeating-linear-gradient(
+            45deg,
+            #f3a5b9 0px,
+            #f3a5b9 10px,
+            #ffd0dc 10px,
+            #ffd0dc 20px
+        );
+
+    opacity: 0.95;
+
+    transform: rotate(3deg);
+
+    z-index: 10;
+
+}
+
+
+/* =========================
+   DOODLES
+========================= */
+
+.doodle {
+
+    position: absolute;
+
+    color: #df6282;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    z-index: 6;
+
+}
+
+
+.doodle1 {
+
+    right: 330px;
+
+    top: 360px;
+
+    font-size: 60px;
+
+    transform: rotate(-10deg);
+
+}
+
+
+.doodle2 {
+
+    right: 390px;
+
+    top: 190px;
+
+    font-size: 45px;
+
+}
+
+
+.doodle3 {
+
+    left: 280px;
+
+    bottom: 120px;
+
+    font-size: 50px;
+
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+
+    position: absolute;
+
+    color: #f8a4b8;
+
+    font-size: 70px;
+
+    z-index: 1;
+
+    opacity: 0.7;
+
+}
+
+
+.heart1 {
+
+    left: 8%;
+
+    top: 12%;
+
+}
+
+
+.heart2 {
+
+    right: 7%;
+
+    top: 8%;
+
+    transform: rotate(20deg);
+
+}
+
+
+.heart3 {
+
+    right: 8%;
+
+    bottom: 8%;
+
+    font-size: 55px;
+
+}
+
+
+/* =========================
+   SPARKLES
+========================= */
+
+.sparkle {
+
+    position: absolute;
+
+    color: white;
+
+    font-size: 50px;
+
+    z-index: 1;
+
+}
+
+
+.sparkle1 {
+
+    left: 11%;
+
+    bottom: 30%;
+
+}
+
+
+.sparkle2 {
+
+    left: 8%;
+
+    bottom: 15%;
+
+    font-size: 30px;
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .paper {
+
+        width: 94vw;
+
+        height: 80vh;
+
+    }
+
+
+    .polaroid {
+
+        width: 190px;
+
+        height: 220px;
+
+        right: 20px;
+
+    }
+
+
+    .content {
+
+        width: 75%;
+
+        left: 2%;
+
+    }
+
+
+    h1 {
+
+        font-size: 85px;
+
+    }
+
+
+    .message {
+
+        font-size: 38px;
+
+    }
+
+
+    .question {
+
+        font-size: 43px;
+
+    }
+
+
+    button {
+
+        min-width: 120px;
+
+        height: 60px;
+
+        font-size: 30px;
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .page {
+
+        background:
+            linear-gradient(
+                90deg,
+                #e887a1 0%,
+                #e887a1 25%,
+                #2a101b 25%,
+                #2a101b 100%
+            );
+
+    }
+
+
+    .paper {
+
+        width: 94vw;
+
+        height: 82vh;
+
+        border-radius:
+            60px
+            100px
+            60px
+            100px;
+
+    }
+
+
+    .paper-border {
+
+        inset: 12px;
+
+        border-radius:
+            50px
+            90px
+            50px
+            90px;
+
+    }
+
+
+    .polaroid {
+
+        width: 145px;
+
+        height: 170px;
+
+        right: 10px;
+
+        top: 25px;
+
+        padding: 7px 7px 20px;
+
+    }
+
+
+    .tape {
+
+        width: 90px;
+
+        height: 28px;
+
+        left: 27px;
+
+        top: -12px;
+
+    }
+
+
+    .content {
+
+        width: 92%;
+
+        left: 4%;
+
+        top: 58%;
+
+    }
+
+
+    h1 {
+
+        font-size: 75px;
+
+        margin-bottom: 15px;
+
+    }
+
+
+    .message {
+
+        font-size: 30px;
+
+    }
+
+
+    .question {
+
+        font-size: 38px;
+
+    }
+
+
+    .buttons {
+
+        gap: 12px;
+
+        margin-top: 25px;
+
+    }
+
+
+    button {
+
+        min-width: 105px;
+
+        height: 55px;
+
+        font-size: 28px;
+
+        padding: 5px 15px;
+
+    }
+
+
+    button span {
+
+        display: none;
+
+    }
+
+
+    .doodle {
+
+        display: none;
+
+    }
+
+}
+/* =========================
+   NO PAGE
+========================= */
+
+.no-page {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #e887a1 0%,
+            #e887a1 38%,
+            #2a101b 38%,
+            #2a101b 100%
+        );
+
+    z-index: 100;
+
+}
+
+
+/* Pink stripes */
+
+.no-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 38%;
+
+    height: 100%;
+
+    background-image:
+
+        repeating-linear-gradient(
+            90deg,
+            rgba(255,255,255,0.28) 0px,
+            rgba(255,255,255,0.28) 2px,
+            transparent 2px,
+            transparent 13px
+        );
+
+}
+
+
+/* =========================
+   NO PAPER
+========================= */
+
+.no-paper {
+
+    position: relative;
+
+    width: 900px;
+
+    height: 620px;
+
+    max-width: 90vw;
+
+    max-height: 85vh;
+
+    background: #fffdf5;
+
+    border-radius:
+        100px
+        170px
+        90px
+        150px;
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,0.4);
+
+    background-image:
+
+        linear-gradient(
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        );
+
+    background-size: 30px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+}
+
+
+/* =========================
+   DOTTED BORDER
+========================= */
+
+.no-paper-border {
+
+    position: absolute;
+
+    inset: 18px;
+
+    border:
+
+        3px dashed
+        #f2a4b9;
+
+    border-radius:
+        90px
+        150px
+        80px
+        130px;
+
+}
+
+
+/* =========================
+   ANGRY CAT
+========================= */
+
+.angry-cat {
+
+    width: 250px;
+
+    height: 250px;
+
+    object-fit: contain;
+
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: -30px;
+
+}
+
+
+/* =========================
+   HOW DARE YOU
+========================= */
+
+.no-paper h2 {
+
+    font-family:
+        'Bebas Neue',
+        sans-serif;
+
+    font-size: 65px;
+
+    letter-spacing: 2px;
+
+    color: #ae3153;
+
+    margin-top: -5px;
+
+    z-index: 5;
+
+}
+
+
+/* =========================
+   GO BACK BUTTON
+========================= */
+
+.back-button {
+
+    margin-top: 20px;
+
+    min-width: 150px;
+
+    height: 55px;
+
+    padding: 8px 25px;
+
+    border-radius: 35px;
+
+    border: 3px solid #a84261;
+
+    background: #c95b7b;
+
+    color: white;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    box-shadow:
+
+        0 6px 0
+        #a84261;
+
+    transition: 0.25s;
+
+}
+
+
+.back-button:hover {
+
+    transform: translateY(-4px);
+
+    background: #b64d6d;
+
+}
+
+
+.back-button:active {
+
+    transform: translateY(3px);
+
+    box-shadow:
+
+        0 2px 0
+        #a84261;
+
+}
+
+
+/* =========================
+   NO PAGE MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .no-paper {
+
+        width: 94vw;
+
+        height: 80vh;
+
+        border-radius:
+            60px
+            100px
+            60px
+            100px;
+
+    }
+
+
+    .no-paper-border {
+
+        inset: 12px;
+
+        border-radius:
+            50px
+            90px
+            50px
+            90px;
+
+    }
+
+
+    .angry-cat {
+    width: 330px;
+    height: 330px;
+    object-fit: contain;
+    position: relative;
+    z-index: 5;
+    margin-top: -30px;
+}
+
+
+    .no-paper h2 {
+
+        font-size: 48px;
+
+    }
+
+}
+/* =================================
+   YES PAGE
+================================= */
+
+.yes-page {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #e887a1 0%,
+            #e887a1 38%,
+            #2a101b 38%,
+            #2a101b 100%
+        );
+
+    z-index: 200;
+
+}
+
+
+/* Pink stripes */
+
+.yes-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 38%;
+
+    height: 100%;
+
+    background-image:
+
+        repeating-linear-gradient(
+            90deg,
+            rgba(255,255,255,0.28) 0px,
+            rgba(255,255,255,0.28) 2px,
+            transparent 2px,
+            transparent 13px
+        );
+
+}
+
+
+/* =================================
+   YES PAPER
+================================= */
+
+.yes-paper {
+
+    position: relative;
+
+    width: 900px;
+
+    height: 620px;
+
+    max-width: 90vw;
+
+    max-height: 85vh;
+
+    background: #fffdf5;
+
+    border-radius:
+        100px
+        170px
+        90px
+        150px;
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,0.4);
+
+    background-image:
+
+        linear-gradient(
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        );
+
+    background-size: 30px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+}
+
+
+/* =================================
+   DOTTED BORDER
+================================= */
+
+.yes-paper-border {
+
+    position: absolute;
+
+    inset: 18px;
+
+    border:
+
+        3px dashed
+        #f2a4b9;
+
+    border-radius:
+        90px
+        150px
+        80px
+        130px;
+
+}
+
+
+/* =================================
+   GOOD CAT
+================================= */
+
+.good-cat {
+
+    width: 330px;
+
+    height: 330px;
+
+    object-fit: contain;
+
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: -45px;
+
+}
+
+
+/* =================================
+   GOOD GIRL TEXT
+================================= */
+
+.yes-paper h2 {
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 42px;
+
+    font-weight: 700;
+
+    color: #b34868;
+
+    margin-top: -30px;
+
+    z-index: 5;
+
+    transform: rotate(-2deg);
+
+}
+
+
+.yes-paper h2 span {
+
+    font-size: 30px;
+
+}
+
+
+/* =================================
+   CLICK BUTTON
+================================= */
+
+.click-button {
+
+    min-width: 150px;
+
+    height: 60px;
+
+    padding: 8px 30px;
+
+    margin-top: 12px;
+
+    border-radius: 35px;
+
+    border: 3px solid #a84261;
+
+    background: #c95b7b;
+
+    color: white;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    box-shadow:
+
+        0 7px 0
+        #a84261,
+
+        0 10px 18px
+        rgba(90,20,40,0.2);
+
+    transition: 0.25s ease;
+
+}
+
+
+.click-button:hover {
+
+    transform:
+        translateY(-4px)
+        rotate(-2deg);
+
+    background: #b64d6d;
+
+}
+
+
+.click-button:active {
+
+    transform: translateY(3px);
+
+    box-shadow:
+
+        0 3px 0
+        #a84261;
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    .yes-paper {
+
+        width: 94vw;
+
+        height: 80vh;
+
+        border-radius:
+            60px
+            100px
+            60px
+            100px;
+
+    }
+
+
+    .yes-paper-border {
+
+        inset: 12px;
+
+        border-radius:
+            50px
+            90px
+            50px
+            90px;
+
+    }
+
+
+    .good-cat {
+
+        width: 230px;
+
+        height: 230px;
+
+    }
+
+
+    .yes-paper h2 {
+
+        font-size: 34px;
+
+    }
+
+
+    .click-button {
+
+        min-width: 125px;
+
+        height: 52px;
+
+        font-size: 29px;
+
+    }
+
+}
+/* =================================
+   BIRTHDAY PAGE
+================================= */
+
+.birthday-page {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #e887a1 0%,
+            #e887a1 38%,
+            #2a101b 38%,
+            #2a101b 100%
+        );
+
+    z-index: 300;
+
+}
+
+
+/* Pink stripes */
+
+.birthday-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 38%;
+
+    height: 100%;
+
+    background-image:
+
+        repeating-linear-gradient(
+            90deg,
+            rgba(255,255,255,0.28) 0px,
+            rgba(255,255,255,0.28) 2px,
+            transparent 2px,
+            transparent 13px
+        );
+
+}
+
+
+/* =================================
+   PAPER
+================================= */
+
+.birthday-paper {
+
+    position: relative;
+
+    width: 900px;
+
+    height: 620px;
+
+    max-width: 90vw;
+
+    max-height: 85vh;
+
+    background: #fffdf5;
+
+    border-radius:
+        100px
+        170px
+        90px
+        150px;
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,0.4);
+
+    background-image:
+
+        linear-gradient(
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(190,190,190,0.13) 1px,
+            transparent 1px
+        );
+
+    background-size: 30px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    z-index: 2;
+
+}
+
+
+/* =================================
+   DOTTED BORDER
+================================= */
+
+.birthday-paper-border {
+
+    position: absolute;
+
+    inset: 18px;
+
+    border:
+        3px dashed
+        #f2a4b9;
+
+    border-radius:
+        90px
+        150px
+        80px
+        130px;
+
+}
+
+
+/* =================================
+   BIRTHDAY CAT
+================================= */
+
+.birthday-cat {
+
+    width: 260px;
+
+    height: 240px;
+
+    object-fit: contain;
+
+    z-index: 5;
+
+    margin-top: -25px;
+
+}
+
+
+/* =================================
+   HEADING
+================================= */
+
+.birthday-paper h2 {
+
+    font-family:
+        'Bebas Neue',
+        sans-serif;
+
+    font-size: 48px;
+
+    letter-spacing: 1px;
+
+    color: #ae3153;
+
+    margin-top: -5px;
+
+    z-index: 5;
+
+}
+
+
+.birthday-paper h2 span {
+
+    font-size: 35px;
+
+}
+
+
+/* =================================
+   FUNNY WISH
+================================= */
+
+.birthday-wish {
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 27px;
+
+    line-height: 1.25;
+
+    color: #5b2636;
+
+    max-width: 650px;
+
+    margin-top: 8px;
+
+    z-index: 5;
+
+}
+
+
+/* =================================
+   NEXT BUTTON
+================================= */
+
+.next-button {
+
+    min-width: 120px;
+
+    height: 50px;
+
+    margin-top: 15px;
+
+    padding: 5px 25px;
+
+    border-radius: 30px;
+
+    border: 3px solid #a84261;
+
+    background: #c95b7b;
+
+    color: white;
+
+    font-family:
+        'Caveat',
+        cursive;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    box-shadow:
+
+        0 6px 0 #a84261;
+
+    transition: 0.25s ease;
+
+}
+
+
+.next-button:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+.next-button:active {
+
+    transform: translateY(3px);
+
+    box-shadow:
+        0 2px 0 #a84261;
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    .birthday-paper {
+
+        width: 94vw;
+
+        height: 80vh;
+
+        padding: 20px;
+
+        border-radius:
+            60px
+            100px
+            60px
+            100px;
+
+    }
+
+
+    .birthday-paper-border {
+
+        inset: 12px;
+
+        border-radius:
+            50px
+            90px
+            50px
+            90px;
+
+    }
+
+
+    .birthday-cat {
+
+        width: 190px;
+
+        height: 180px;
+
+    }
+
+
+    .birthday-paper h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .birthday-wish {
+
+        font-size: 22px;
+
+    }
+
+}
